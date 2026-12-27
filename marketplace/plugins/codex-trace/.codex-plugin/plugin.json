@@ -1,0 +1,23 @@
+{
+  "name": "codex-trace",
+  "version": "1.1.0",
+  "description": "本机 Codex 对话的请求、响应、工具往返及 Token 使用明细。",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "消息监测",
+    "shortDescription": "按轮次和步骤追踪模型请求、工具往返、用量及耗时",
+    "longDescription": "只读查看本地会话日志和主动录制的 Rollout Trace，可按请求查看实发输入、模型响应、工具参数、返回结果和用量。",
+    "developerName": "本机消息工具",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "composerIcon": "./icon.svg",
+    "logo": "./icon.svg",
+    "defaultPrompt": [
+      "打开当前对话的消息监测面板。"
+    ]
+  }
+}

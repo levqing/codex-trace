@@ -1,0 +1,11 @@
+{
+  "name": "codex-trace-local",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.mjs --open",
+    "build:plugin": "node scripts/build-plugin.mjs",
+    "test": "node --test",
+    "record": "node start.mjs --open --record-cli"
+  }
+}

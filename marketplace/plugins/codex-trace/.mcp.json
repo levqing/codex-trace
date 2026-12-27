@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "codex-trace": {
+      "command": "node",
+      "args": [
+        "./app/start.mjs",
+        "--mcp"
+      ],
+      "cwd": "."
+    }
+  }
+}

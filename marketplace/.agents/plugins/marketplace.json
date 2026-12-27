@@ -1,0 +1,20 @@
+{
+  "name": "local-message-tools",
+  "interface": {
+    "displayName": "本机消息工具"
+  },
+  "plugins": [
+    {
+      "name": "codex-trace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-trace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

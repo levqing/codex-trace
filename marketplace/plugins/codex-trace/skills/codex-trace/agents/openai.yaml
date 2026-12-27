@@ -1,0 +1,4 @@
+interface:
+  display_name: "消息监测"
+  short_description: "在 Codex 对话旁展开模型请求、工具返回与 Token 详情"
+  default_prompt: "使用 $codex-trace 在右侧打开当前会话的消息监测面板。"
